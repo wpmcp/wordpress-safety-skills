@@ -5,7 +5,7 @@
 ## The agent does not seem to use the skills
 
 - **Start a new session.** Most agents read the list of skills when a session starts.
-- **Check where they were installed.** `npx skills list` shows installed skills and the agents they are linked to. Claude Code project skills live in `.claude/skills/`; Codex, Cursor, Copilot and most others read `.agents/skills/`. A project install only applies when the agent runs in that project folder; use `-g` to install for your user.
+- **Check where they were installed.** `npx skills list` shows installed skills and the agents they are linked to. Claude Code project skills live in `.claude/skills/`; Codex, Cursor, Copilot and most others read `.agents/skills/`. A project install only applies when the agent runs in that project folder; use `-g` to install for your user (Codex and Cursor then read `~/.agents/skills/`, Claude Code reads `~/.claude/skills/`).
 - **Name the skill.** Agents pick a skill when your request matches its description. If yours is phrased differently, say "Use wordpress-safe-changes for this."
 - **Claude Code plugin:** run `/plugin` and check that `wordpress-safety@wpmcp` is installed and enabled.
 
@@ -35,7 +35,8 @@ The skills assume WP-CLI or REST access to the site. Check that `wp --info` work
 
 - If you skipped the two questions at install, set them with `/plugin configure wpmcp-connect@wpmcp` inside Claude Code.
 - Enter the domain only (`example.com`), without `https://` or a trailing slash.
-- The value for the password is the base64 of `username:application-password`, not the application password itself: `printf 'admin:abcd efgh ijkl mnop' | base64`.
+- The site must answer over HTTPS; the plugin always connects to `https://<your-domain>`. A local site without SSL cannot connect.
+- The value for the password is the base64 of `username:application-password`, not the application password itself: `printf 'admin:abcd efgh ijkl mnop' | base64 | tr -d '\n'` (the `tr` stops Linux `base64` from wrapping long values onto a second line).
 - Check the REST API answers: `curl -s -o /dev/null -w "%{http_code}\n" https://<your-domain>/wp-json/` should print `200`. A 404 usually means plain permalinks or a plugin blocking the REST API. Then check WPMCP is active under Plugins.
 - A site in a subfolder (`example.com/blog`) needs that path in the domain field.
 - Some hosts strip the `Authorization` header, and some security plugins turn application passwords off. The check step on the plugin's **wpmcp > Connection** screen tests the sign-in.

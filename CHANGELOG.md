@@ -2,6 +2,12 @@
 
 All notable changes to this repository. Versions match the `version` of the `wordpress-safety` plugin in `.claude-plugin/marketplace.json`.
 
+## Unreleased
+
+### Changed
+
+- Docs: Cursor reads global installs from `~/.agents/skills/` (Cloud Agents sync only `~/.cursor/skills/`); `wpmcp-connect` needs HTTPS, shows in `/mcp` as `plugin:wpmcp-connect:wpmcp`, and the base64 example no longer wraps on Linux; the code of conduct lists an email for reports.
+
 ## 1.0.1 - 2026-12-06
 
 ### Added

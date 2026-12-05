@@ -65,7 +65,7 @@ Start a new session after installing, then check with `/plugin` (the skills appe
 npx skills add wpmcp/wordpress-safety-skills -a cursor
 ```
 
-The skills land in the project's `.agents/skills/` folder; with `-g` they go to your user folder instead, and the CLI prints the exact path. For an always-on reminder in every chat, also copy the rule into your project:
+The skills land in the project's `.agents/skills/` folder; with `-g` they go to `~/.agents/skills/`, which Cursor reads as user-level skills alongside `~/.cursor/skills/`. Cloud Agents only sync `~/.cursor/skills/`, so copy the skills there if you use Cloud Agents. For an always-on reminder in every chat, also copy the rule into your project:
 
 ```bash
 mkdir -p .cursor/rules
