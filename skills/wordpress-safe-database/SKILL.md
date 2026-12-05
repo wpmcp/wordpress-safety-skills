@@ -75,7 +75,10 @@ run it.
 
 On a site with the free [WPMCP](https://github.com/wpmcp/wordpress-mcp?utm_source=skills-repo&utm_medium=referral&utm_content=wordpress-safe-database)
 plugin, `wpmcp/list-tables`, `wpmcp/describe-table` and `wpmcp/query` give the
-same inspection over MCP, and row writes are snapshotted so
-`wpmcp/rollback-operation` restores the rows. `wpmcp/trigger-backup` takes a
-site backup before a bulk job. A snapshot restores
-rows, not consequences, so the rules above still apply.
+same inspection over MCP (`wpmcp/query` is read-only). Row writes go through
+`wpmcp/insert-row`, `wpmcp/update-rows` and `wpmcp/delete-rows`, which are off
+until the site owner enables database writes; updates and deletes need an
+equality `WHERE` and `confirm: true`, and are snapshotted so
+`wpmcp/rollback-operation` restores the rows when the table has a primary key.
+`wpmcp/trigger-backup` takes a site backup before a bulk job. A snapshot
+restores rows, not consequences, so the rules above still apply.

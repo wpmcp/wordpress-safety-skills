@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/wpmcp/wordpress-safety-skills/security/advisories/new
+    about: Report privately through a GitHub security advisory, never in a public issue.
+  - name: Problem with the WPMCP plugin
+    url: https://github.com/wpmcp/wordpress-mcp/issues
+    about: Bugs and requests for the WPMCP plugin itself belong in its own repository.

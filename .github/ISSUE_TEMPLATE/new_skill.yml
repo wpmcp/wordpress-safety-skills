@@ -1,0 +1,32 @@
+name: New skill or change to a skill
+description: Propose a new skill, or a new step or check in an existing one
+title: "[Proposal]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: job
+    attributes:
+      label: The job
+      description: What a user asks the agent to do, in their words, and where agents go wrong today.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why the existing skills do not cover it
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Test scenario
+      description: A prompt, what a careful agent should do, and what it should not do.
+    validations:
+      required: true
+  - type: textarea
+    id: commands
+    attributes:
+      label: Commands involved
+      description: The WP-CLI or REST commands the skill would use.
+    validations:
+      required: false

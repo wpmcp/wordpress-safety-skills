@@ -1,0 +1,64 @@
+name: Skill problem
+description: A skill has a wrong command, a missing check, or led an agent to a bad result
+title: "[Skill]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not report a security problem here. Use a private advisory: https://github.com/wpmcp/wordpress-safety-skills/security/advisories/new
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Skill
+      options:
+        - wordpress-safe-changes
+        - wordpress-safe-database
+        - wordpress-incident-response
+        - woocommerce-catalog-and-orders
+        - wordpress-block-edits
+        - wordpress-cache-and-speed
+        - Cursor rule (wordpress-live-site.mdc)
+        - wpmcp-connect plugin
+        - Install or docs
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Prompt
+      description: What you asked the agent.
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened, and what should have happened
+      description: The commands the agent ran or the step that is wrong, and the safe behaviour you expected.
+    validations:
+      required: true
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and client
+      placeholder: "Claude Code 2.x, Codex CLI, Cursor, ..."
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How you installed
+      options:
+        - npx skills add
+        - Claude Code marketplace
+        - Manual copy
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: WordPress, WooCommerce and WP-CLI versions
+      placeholder: "WordPress 6.9, WooCommerce 10.x, WP-CLI 2.12"
+    validations:
+      required: false
