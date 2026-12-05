@@ -16,7 +16,7 @@ The skills are plain folders with a `SKILL.md` file each, in the [Agent Skills](
 npx skills add wpmcp/wordpress-safety-skills
 ```
 
-The [skills CLI](https://github.com/vercel-labs/skills) detects the agents on your machine, asks which ones to install for, and copies or links the six skills into each agent's skills folder in the current project.
+The [skills CLI](https://github.com/vercel-labs/skills) detects the agents on your machine, asks which ones to install for, and puts the six skills in each agent's skills folder in the current project. Agents that share `.agents/skills/` share one copy; others (Claude Code uses `.claude/skills/`) get a link to it.
 
 Useful options:
 
@@ -65,7 +65,7 @@ Start a new session after installing, then check with `/plugin` (the skills appe
 npx skills add wpmcp/wordpress-safety-skills -a cursor
 ```
 
-The skills land in the project's `.agents/skills/` folder (or `~/.cursor/skills/` with `-g`). For an always-on reminder in every chat, also copy the rule into your project:
+The skills land in the project's `.agents/skills/` folder; with `-g` they go to your user folder instead, and the CLI prints the exact path. For an always-on reminder in every chat, also copy the rule into your project:
 
 ```bash
 mkdir -p .cursor/rules
@@ -80,7 +80,7 @@ The rule is short: confirm the site, read before writing, smallest write, restor
 npx skills add wpmcp/wordpress-safety-skills -a codex
 ```
 
-Codex reads skills from `.agents/skills/` in the project (or `~/.agents/skills/` with `-g`). If your site lives in a repository, also add the [AGENTS.md block](../README.md#agentsmd-block-for-codex-and-other-agents) so the core rules apply even when no skill is loaded.
+Codex reads skills from `.agents/skills/` in the project, or `~/.agents/skills/` for a global install (`-g`). If your site lives in a repository, also add the [AGENTS.md block](../README.md#agentsmd-block-for-codex-and-other-agents) so the core rules apply even when no skill is loaded.
 
 ## GitHub Copilot, Gemini CLI, Windsurf, Cline and others
 

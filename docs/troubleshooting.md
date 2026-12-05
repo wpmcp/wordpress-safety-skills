@@ -33,6 +33,7 @@ The skills assume WP-CLI or REST access to the site. Check that `wp --info` work
 
 ## wpmcp-connect cannot reach the site
 
+- If you skipped the two questions at install, set them with `/plugin configure wpmcp-connect@wpmcp` inside Claude Code.
 - Enter the domain only (`example.com`), without `https://` or a trailing slash.
 - The value for the password is the base64 of `username:application-password`, not the application password itself: `printf 'admin:abcd efgh ijkl mnop' | base64`.
 - Check the REST API answers: `curl -s -o /dev/null -w "%{http_code}\n" https://<your-domain>/wp-json/` should print `200`. A 404 usually means plain permalinks or a plugin blocking the REST API. Then check WPMCP is active under Plugins.
