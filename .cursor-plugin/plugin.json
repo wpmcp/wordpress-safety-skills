@@ -1,7 +1,7 @@
 {
   "name": "wordpress-safety",
   "displayName": "WordPress safety skills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Skills and an always-on rule that teach Cursor to change a live WordPress site safely: read first, change one thing, check it, know how to undo it.",
   "author": { "name": "WPMCP" },
   "license": "GPL-2.0-or-later",
