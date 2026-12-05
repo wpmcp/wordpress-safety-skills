@@ -1,0 +1,17 @@
+---
+description: Rules for changing a live WordPress or WooCommerce site
+globs:
+alwaysApply: true
+---
+
+When working on a live WordPress or WooCommerce site:
+
+- Confirm which site you are on (`wp option get siteurl`) and prefer staging.
+- Read the current state before any write; save the before value.
+- Make the smallest write (one field, one block, one product), then read it back.
+- If a result is wrong, restore the before value instead of stacking fixes.
+- Say before you do it when an action cannot be undone (emails, order status changes, cache purges, sessions, deletes).
+- Use WP-CLI or REST commands, not raw SQL, for posts, meta, options, users and products.
+- Never read credential columns; never route around a permission refusal.
+
+Detailed procedures are in the skills of this plugin: wordpress-safe-changes, wordpress-safe-database, wordpress-incident-response, woocommerce-catalog-and-orders, wordpress-block-edits, wordpress-cache-and-speed.

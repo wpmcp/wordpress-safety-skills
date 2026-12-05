@@ -1,0 +1,32 @@
+{
+  "name": "wpmcp",
+  "description": "Skills that teach coding agents to change a live WordPress site safely",
+  "owner": { "name": "WPMCP", "url": "https://wpmcp-pro.com" },
+  "plugins": [
+    {
+      "name": "wordpress-safety",
+      "source": "./",
+      "description": "Six skills: safe changes, database, incident response, WooCommerce, block edits, caching. Work with WP-CLI alone.",
+      "version": "1.0.0",
+      "author": { "name": "WPMCP", "url": "https://wpmcp-pro.com" },
+      "homepage": "https://github.com/wpmcp/wordpress-safety-skills",
+      "repository": "https://github.com/wpmcp/wordpress-safety-skills",
+      "license": "GPL-2.0-or-later",
+      "keywords": ["wordpress", "woocommerce", "wp-cli", "safety", "skills"],
+      "strict": false,
+      "skills": [
+        "./skills/wordpress-safe-changes",
+        "./skills/wordpress-safe-database",
+        "./skills/wordpress-incident-response",
+        "./skills/woocommerce-catalog-and-orders",
+        "./skills/wordpress-block-edits",
+        "./skills/wordpress-cache-and-speed"
+      ]
+    },
+    {
+      "name": "wpmcp-connect",
+      "source": "./plugins/wpmcp-connect",
+      "description": "Connects Claude Code to your WordPress site running the free WPMCP plugin"
+    }
+  ]
+}

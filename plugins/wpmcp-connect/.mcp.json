@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "wpmcp": {
+      "type": "http",
+      "url": "https://${user_config.site_domain}/wp-json/mcp/wpmcp-server",
+      "headers": { "Authorization": "Basic ${user_config.basic_auth}" }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "wpmcp-connect",
+  "version": "1.0.0",
+  "description": "Adds your WordPress site, running the free WPMCP plugin, as an MCP server in Claude Code",
+  "author": {
+    "name": "WPMCP",
+    "url": "https://wpmcp-pro.com"
+  },
+  "homepage": "https://github.com/wpmcp/wordpress-mcp",
+  "repository": "https://github.com/wpmcp/wordpress-safety-skills",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "wordpress",
+    "mcp",
+    "woocommerce",
+    "undo"
+  ],
+  "userConfig": {
+    "site_domain": {
+      "type": "string",
+      "title": "WordPress domain",
+      "description": "Your site's domain only, for example example.com (no https://). WPMCP must be active.",
+      "required": true
+    },
+    "basic_auth": {
+      "type": "string",
+      "title": "Application password (base64)",
+      "description": "base64 of username:application-password (WordPress > Users > Profile > Application Passwords)",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "privacyPolicyUrl": "https://wpmcp-pro.com/privacy",
+  "icon": "./.claude-plugin/icon.png"
+}
