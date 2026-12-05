@@ -19,7 +19,7 @@
     "site_domain": {
       "type": "string",
       "title": "WordPress domain",
-      "description": "Your site's domain only, for example example.com (no https://). WPMCP must be active.",
+      "description": "Your site's domain, for example example.com, or example.com/blog for a site in a subfolder (no https://, no trailing slash). WPMCP must be active.",
       "required": true
     },
     "basic_auth": {
