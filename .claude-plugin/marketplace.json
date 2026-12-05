@@ -7,7 +7,7 @@
       "name": "wordpress-safety",
       "source": "./",
       "description": "Six skills: safe changes, database, incident response, WooCommerce, block edits, caching. Work with WP-CLI alone.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": { "name": "WPMCP", "url": "https://wpmcp-pro.com" },
       "homepage": "https://github.com/wpmcp/wordpress-safety-skills",
       "repository": "https://github.com/wpmcp/wordpress-safety-skills",

@@ -1,6 +1,6 @@
 {
   "name": "wpmcp-connect",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Adds your WordPress site, running the free WPMCP plugin, as an MCP server in Claude Code",
   "author": {
     "name": "WPMCP",

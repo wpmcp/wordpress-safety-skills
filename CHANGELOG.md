@@ -2,7 +2,7 @@
 
 All notable changes to this repository. Versions match the `version` of the `wordpress-safety` plugin in `.claude-plugin/marketplace.json`.
 
-## Unreleased
+## 1.0.1 - 2026-12-06
 
 ### Added
 
