@@ -1,6 +1,5 @@
 ---
 description: Rules for changing a live WordPress or WooCommerce site
-globs:
 alwaysApply: true
 ---
 
