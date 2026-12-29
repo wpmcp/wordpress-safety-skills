@@ -8,7 +8,7 @@ Six Agent Skills that teach Claude Code, Codex, Cursor, GitHub Copilot and other
 
 Works with WP-CLI or the REST API alone. [WPMCP](#optional-do-it-live-with-undo-wpmcp) is optional.
 
-[![skills.sh](https://skills.sh/b/wpmcp/wordpress-safety-skills)](https://skills.sh/wpmcp/wordpress-safety-skills/wordpress-safe-changes) [![License: GPL v2+](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE)
+[![skills.sh](https://skills.sh/b/wpmcp/wordpress-safety-skills)](https://skills.sh/wpmcp/wordpress-safety-skills) [![License: GPL v2+](https://img.shields.io/badge/license-GPL--2.0--or--later-blue.svg)](LICENSE)
 
 </div>
 
